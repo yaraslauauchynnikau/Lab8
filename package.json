@@ -1,0 +1,29 @@
+{
+  "name": "lab8",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon -r dotenv/config source.js dotenv_config_path=.env.dev",
+    "prod": "node -r dotenv/config source.js dotenv_config_path=.env.prod",
+    "deploy": "node -r dotenv/config main.js dotenv_config_path=.env.domain"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yaraslauauchynnikau/Lab8.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yaraslauauchynnikau/Lab8/issues"
+  },
+  "homepage": "https://github.com/yaraslauauchynnikau/Lab8#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "nodemon": "^3.1.11"
+  }
+}
